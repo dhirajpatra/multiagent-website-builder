@@ -1,0 +1,27 @@
+# AI Multi-Agent Website Development Crew
+# Requirements file
+
+# Note: This system uses built-in Python libraries for maximum compatibility
+# The only external dependency is network access to the Anthropic API
+
+# Python Standard Library (no installation needed):
+# - asyncio - for async agent execution
+# - json - for data serialization
+# - os - for file operations
+# - time - for timestamps
+# - typing - for type hints
+# - dataclasses - for data structures
+# - urllib - for HTTP requests
+
+# Optional dependencies for enhanced features:
+# If you want to use aiohttp instead of urllib (when network is available):
+# aiohttp>=3.9.0
+
+# For development and testing:
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
+# black>=23.0.0
+# pylint>=2.17.0
+
+# The system is designed to work with minimal dependencies
+# to ensure maximum portability and ease of use.
